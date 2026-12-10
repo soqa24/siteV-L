@@ -1,0 +1,15 @@
+@import './mixins';
+@import './base';
+@import './globals';
+
+
+/* components*/
+@import './components/header';
+@import './components/home/letter.scss';
+@import './components/home/home.scss';
+@import './components/home/timer.scss';
+@import './components/home/gallery.scss';
+@import './components/home/family-framework.scss';
+@import './components/home/timeline-page.scss';
+@import './components/home/facts.scss';
+@import './components/footer';

@@ -1,0 +1,71 @@
+.timer {
+  max-width: 420px;
+  background-color: #faf8f6;
+  margin: 0 auto;
+  padding: 40px 0 50px;
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+
+  &__decoration-heart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    &::before,
+    &::after {
+      content: '';
+      width: 40%;
+      height: 1px;
+      background-color: var(--second-color);
+    }
+  }
+
+  &__decoration-infinity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    &::before,
+    &::after {
+      content: '';
+      width: 36%;
+      height: 1px;
+      background-color: var(--second-color);
+    }
+  }
+
+  &__title {
+    font-size: 14px;
+    color: var(--main-color);
+    letter-spacing: 0.05em;
+    margin: 20px 0 16px;
+    text-transform: uppercase;
+  }
+
+  &__grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  &__unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    span:last-child {
+      font-size: 13px;
+      color: #666;
+      margin-top: 4px;
+    }
+  }
+  &__value {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1;
+    color: #2c2c2c;
+  }
+}

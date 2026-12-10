@@ -1,0 +1,52 @@
+.heading {
+  &-h1 {
+    font-size: 48px;
+
+  }
+
+  &-h2 {
+    font-size: 34px;
+  }
+
+  &-h3 {
+    font-size: 30px;
+  }
+
+  &-h4 {
+    font-size: 26px;
+  }
+
+  &-h5 {
+    font-size: 22px;
+
+  }
+
+  &-h1,
+  &-h2,
+  &-h3,
+  &-h4,
+  &-h5 {
+    line-height: 120%;
+  }
+}
+
+.text {
+  &-p {
+
+    &-large {
+      font-size: 20px;
+    }
+
+    &-medium {
+      font-size: 18px;
+    }
+
+    &-default {
+      font-size: 16px;
+    }
+
+    &-small {
+      font-size: 14px;
+    }
+  }
+}

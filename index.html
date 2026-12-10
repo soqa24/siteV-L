@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body class="body ">
+    <!-- locked -->
+    <!-- <div class="envelope" id="envelope">
+		  <div class="envelope__box">
+			  <img src="img/letter/up-letter.png" alt="Верхняя часть конверта" class="envelope__part envelope__part--top">
+			  <img src="img/letter/bottom-letter.png" alt="Нижняя часть конверта" class="envelope__part envelope__part--bottom">
+			  <button class="envelope__seal" id="sealBtn" aria-label="Открыть письмо">
+				  <img src="img/letter/seal.png" alt="Восковая печать" class="envelope__seal-img">
+			  </button>
+		  </div>
+	  </div> -->
+    <div class="wrapper">
+      <section class="hero">
+        <div class="container">
+          <svg svg
+            xmlns="http://w3.org"
+            viewBox="0 0 24 24"
+            width="48"
+            height="48"
+            fill="var(--vine-color)"
+          >
+            <path
+              d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+            />
+          </svg>
+          <h1 class="hero__title heading-h1">Я тебя <br />люблю</h1>
+          <span class="hero__line"></span>
+          <h4 class="hero__title--h5 heading-h5">
+            Влюбиться в тебя<br />было самым лучшим <br />на свете моменте
+          </h4>
+          <h4 class="hero__title--h5 heading-h5">
+            Быть вместе —<br />значит навсегда)
+            <svg
+              version="1.0"
+              xmlns="http://www.w3.org/2000/svg"
+              width="40"
+              height="20"
+              viewBox="0 0 1280.000000 640.000000"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <g
+                transform="translate(0.000000,640.000000) scale(0.100000,-0.100000)"
+                fill="var(--vine-color)"
+                stroke="none"
+              >
+                <path
+                  d="M9638 6075 c-772 -93 -1504 -467 -2317 -1184 -198 -174 -334 -303
+                  -657 -624 -230 -229 -264 -258 -281 -249 -11 6 -100 93 -199 194 -1144 1171
+                  -1886 1664 -2745 1822 -560 103 -1141 38 -1669 -186 -885 -376 -1533 -1167
+                  -1714 -2093 -41 -207 -51 -318 -51 -565 0 -392 54 -719 176 -1065 338 -964
+                  1145 -1627 2164 -1779 634 -95 1337 26 1957 335 243 121 448 250 703 441 321
+                  239 556 450 1061 950 176 175 327 318 334 318 8 0 77 -66 154 -146 172 -179
+                  592 -584 770 -743 820 -731 1442 -1055 2226 -1163 58 -8 194 -12 350 -12 213
+                  0 279 4 400 23 650 100 1205 379 1659 832 457 457 742 1045 823 1699 19 155
+                  16 563 -6 720 -78 561 -275 1067 -568 1457 -95 128 -294 332 -425 435 -364
+                  290 -837 486 -1378 570 -172 26 -594 34 -767 13z m-6331 -1199 c336 -71 676
+                  -233 1010 -481 119 -88 297 -234 413 -339 146 -133 880 -850 880 -860 0 -16
+                  -640 -649 -795 -788 -492 -438 -947 -715 -1375 -839 -202 -58 -321 -74 -565
+                  -74 -190 0 -235 3 -334 23 -590 119 -1022 504 -1210 1077 -160 489 -130 953
+                  90 1385 252 496 706 824 1266 915 63 10 146 13 293 10 172 -3 225 -8 327 -29z
+                  m6863 19 c327 -46 605 -171 841 -378 439 -384 649 -1063 517 -1677 -134 -625
+                  -615 -1131 -1229 -1295 -148 -39 -279 -55 -454 -55 -310 0 -559 62 -870 215
+                  -327 160 -642 391 -1037 761 -248 232 -743 719 -746 734 -3 16 466 495 668
+                  681 682 630 1221 933 1800 1014 130 18 382 18 510 0z"
+                />
+              </g>
+            </svg>
+          </h4>
+      </section>
+      <section class="timer">
+        <div class="container">
+          <div class="timer__decoration-heart">
+            <svg xmlns="http://w3.org" width="24" height="24" viewBox="0 0 24 24" fill="var(--vine-color)">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+          <div class="timer__title">С самого прекрасного дня прошло:</div>
+          <div class="timer__grid">
+            <div class="timer__unit"><span class="timer__value" id="days">0</span><span>дней</span></div>
+            <div class="timer__unit"><span class="timer__value" id="hours">0</span><span>часов</span></div>
+            <div class="timer__unit"><span class="timer__value" id="minutes">0</span><span>минут</span></div>
+            <div class="timer__unit"><span class="timer__value" id="seconds">0</span><span>секунд</span></div>
+          </div>
+          <div class="timer__decoration-infinity">
+            <svg
+              version="1.0"
+              xmlns="http://www.w3.org/2000/svg"
+              width="40"
+              height="20"
+              viewBox="0 0 1280.000000 640.000000"
+              preserveAspectRatio="xMidYMid meet"
+            >
+              <g
+                transform="translate(0.000000,640.000000) scale(0.100000,-0.100000)"
+                fill="var(--vine-color)"
+                stroke="none"
+              >
+                <path
+                  d="M9638 6075 c-772 -93 -1504 -467 -2317 -1184 -198 -174 -334 -303
+                  -657 -624 -230 -229 -264 -258 -281 -249 -11 6 -100 93 -199 194 -1144 1171
+                  -1886 1664 -2745 1822 -560 103 -1141 38 -1669 -186 -885 -376 -1533 -1167
+                  -1714 -2093 -41 -207 -51 -318 -51 -565 0 -392 54 -719 176 -1065 338 -964
+                  1145 -1627 2164 -1779 634 -95 1337 26 1957 335 243 121 448 250 703 441 321
+                  239 556 450 1061 950 176 175 327 318 334 318 8 0 77 -66 154 -146 172 -179
+                  592 -584 770 -743 820 -731 1442 -1055 2226 -1163 58 -8 194 -12 350 -12 213
+                  0 279 4 400 23 650 100 1205 379 1659 832 457 457 742 1045 823 1699 19 155
+                  16 563 -6 720 -78 561 -275 1067 -568 1457 -95 128 -294 332 -425 435 -364
+                  290 -837 486 -1378 570 -172 26 -594 34 -767 13z m-6331 -1199 c336 -71 676
+                  -233 1010 -481 119 -88 297 -234 413 -339 146 -133 880 -850 880 -860 0 -16
+                  -640 -649 -795 -788 -492 -438 -947 -715 -1375 -839 -202 -58 -321 -74 -565
+                  -74 -190 0 -235 3 -334 23 -590 119 -1022 504 -1210 1077 -160 489 -130 953
+                  90 1385 252 496 706 824 1266 915 63 10 146 13 293 10 172 -3 225 -8 327 -29z
+                  m6863 19 c327 -46 605 -171 841 -378 439 -384 649 -1063 517 -1677 -134 -625
+                  -615 -1131 -1229 -1295 -148 -39 -279 -55 -454 -55 -310 0 -559 62 -870 215
+                  -327 160 -642 391 -1037 761 -248 232 -743 719 -746 734 -3 16 466 495 668
+                  681 682 630 1221 933 1800 1014 130 18 382 18 510 0z"
+                />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="gallery">
+        <div class="container">
+          <div class="gallery__slider swiper">
+            <div class="gallery__wrapper swiper-wrapper">
+              <div class="gallery__slide swiper-slide">
+                <a href="img/slider/123.jpg" class="glightbox" data-gallery="gallery">
+                  <div class="gallery__counter"></div>
+                  <img src="img/slider/123.jpg" alt="">
+                </a>
+              </div>
+              <div class="gallery__slide swiper-slide">
+                <a href="img/slider/123.jpg" class="glightbox" data-gallery="gallery">
+                  <div class="gallery__counter"></div>
+                  <img src="img/slider/123.jpg" alt="">
+                </a>
+              </div>
+              <div class="gallery__slide swiper-slide">
+                <a href="img/slider/123.jpg" class="glightbox" data-gallery="gallery">
+                  <div class="gallery__counter"></div>
+                  <img src="img/slider/123.jpg" alt="">
+                </a>
+              </div>
+            
+            </div>
+            <div class="gallery__nav">
+              <button class="gallery__btn gallery__btn--prev">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="19" y1="12" x2="5" y2="12"></line>
+                  <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+              </button>
+              <button class="gallery__btn gallery__btn--next">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="timeline-page">
+        <div class="container">
+          <h1 class="timeline-page__title">Важные моменты</h1>
+            <p class="timeline-page__intro">
+              Наша история — это переплетение взглядов,
+              прикосновений и тихих моментов нашего дома,
+              где всегда тепло, даже когда за окном метель.
+              Каждый этап сделал нас теми, кто мы есть сегодня.
+            </p>
+          <div class="timeline-page__grid">
+          <div class="timeline-page__line"></div>
+          <div class="timeline-page__content">
+            <div class="timeline-page__events">
+              <article class="timeline-page__event">
+                <div class="timeline-page__date">03.03.2018</div>
+                <div class="timeline-page__label">Первая встреча</div>
+                <p class="timeline-page__desc">
+                  Тот самый миг, когда мир вдруг стал ярче,
+                  а случайность обернулась судьбой.
+                </p>
+              </article>
+              <article class="timeline-page__event">
+                <div class="timeline-page__date">Июль 2019</div>
+                <div class="timeline-page__label">Признание в любви</div>
+                  <p class="timeline-page__desc">
+                    День, когда слова, которые боялись сорваться,
+                    наконец прозвучали.
+                    </p>
+              </article>
+              <article class="timeline-page__event">
+                <div class="timeline-page__date">18.06.2022</div>
+                <div class="timeline-page__label">Дата свадьбы</div>
+                <p class="timeline-page__desc">
+                  День, когда «я» и «ты» стали единым «мы».
+                </p>
+                </article>
+                <article class="timeline-page__event">
+                  <div class="timeline-page__date">31.10.2023</div>
+                  <div class="timeline-page__label">Рождение сына</div>
+                  <p class="timeline-page__desc">
+                    Момент, когда любовь обрела голос.
+                    В этот день в наш мир ворвался Костя.
+                  </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="family-framework">
+          <img class="family-framework__decoration" src="img/history/flower-top-right.svg" alt="">
+        <div class="container">
+          <h4 class="family-framework__title heading-h4">Наше продолжение любви -</h4>
+          <div class="family-framework__framer">
+            <div class="family-framework__framer__left card">
+              <a href="img/family-framework/family-framework__video.mp4" class="glightbox" data-gallery="family">
+                <video src="img/family-framework/family-framework__video.mp4" loop muted playsinline width="294"></video>
+              </a>
+            </div>
+            <div class="family-framework__framer__right">
+              <div class="family-framework__framer__right--first card">
+                <a href="img/family-framework/family-framework2.jpg" class="glightbox" data-gallery="family">
+                  <img src="img/family-framework/family-framework2.jpg" alt="">
+                </a>
+              </div>
+              <div class="family-framework__framer__right--second card">
+                <a href="img/family-framework/family-framework1.jpg" class="glightbox" data-gallery="family">
+                  <img src="img/family-framework/family-framework1.jpg" alt="">
+                </a>
+              </div>
+            </div>
+          </div>
+          <h4 class="family-framework__title--bottom heading-h4"> наша радость, гармония и любовь наш СЫН</h4>
+        </div>
+        <img class="family-framework__decoration--bottom" src="img/history/flower-bottom-left.svg" alt="">
+      </section>
+      <section class="facts">
+        <div class="container">
+          <h5 class="facts__subtitle heading-h6">
+          Наша история
+        </h5>
+        <h4 class="facts__title heading-h4">
+          6 маленьких<br> фактов о нас
+        </h4>
+        <ul class="facts__list">
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/heart-shapes-svgrepo-com.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 1</span>
+              <h6 class="text-p-large">
+                Мы рядом 
+              </h6>
+              <i class="text-p-small">
+                Даже находясь на расстоянии, <br>
+                мы вегда чувствуем друг друга.
+              </i>
+            </div>
+          </li>
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/sparkles.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 2</span>
+              <h6 class="text-p-default">
+                Каждый миг с тобой дает понять
+                что вот она, настоящая любовь.
+              </h6>
+            </div>
+          </li>
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/651818.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 3</span>
+              <h6 class="text-p-default">
+                Держать тебя за руку-<br>
+                делает мир безопасным.
+              </h6>
+            </div>
+          </li>
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/house-with-heart-shape-svgrepo-com.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 4</span>
+              <h6 class="text-p-default">
+                Всё, что у нас есть,<br>
+                Создали мы.
+              </h6>
+            </div>
+          </li>
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/smile-svgrepo-com.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 5</span>
+              <h6 class="text-p-default">
+                Смеяться до слёз от<br>шуток друг друга.
+              </h6>
+            </div>
+          </li>
+          <li class="facts__item">
+            <div class="facts__item--svg">
+              <img src="img/facts/weather-sunny-svgrepo-com.svg" alt="">
+            </div>
+            <div class="facts__item--text">
+              <span>Факт 6</span>
+              <h6 class="text-p-default">
+                Самый обычный вечер<br>с тобой - особенный.
+              </h6>
+            </div>
+          </li>
+        </ul>
+        </div>
+        
+      </section>
+    </div>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

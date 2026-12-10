@@ -1,0 +1,31 @@
+.hero {
+  background-image: url(../../../img/hero/image.jpeg);
+  background-size: cover;
+  background-position: 75% center;
+  background-repeat: no-repeat;
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: end;
+  overflow: hidden;
+  object-fit: contain;
+  font-family: 'Cormorant Garamond', serif;
+
+  &__title {
+    font-weight: normal;
+    margin: 10px 0 20px;
+
+    &--h5 {
+      font-weight: normal;
+      margin: 20px 0;
+    }
+  }
+
+  &__line {
+    display: block;
+    width: 100px;
+    height: 2px;
+    background-color: var(--vine-color);
+  }
+}

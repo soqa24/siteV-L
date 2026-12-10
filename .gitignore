@@ -1,0 +1,25 @@
+# Зависимости
+node_modules/
+
+# Сборка (результат сборки Vite, если появится)
+dist/
+build/
+
+# Логи и кэш
+*.log
+npm-debug.log*
+.vite/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Файлы редактора
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Файлы окружения (пароли, ключи)
+.env
+.env.local
